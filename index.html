@@ -2,7 +2,51 @@
 <html lang="pt-br">
 <head>
   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lanchonete do Bairro</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <nav>
+    <span class="logo">Lanchonete do Bairro</span>
+    <ul>
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="#cardapio">Cardapio</a></li>
+      <li><a href="promocoes.html">Promocoes</a></li>
+      <li><a href="#contato">Contato</a></li>
+    </ul>
+  </nav>
+
+  <section id="hero">
+    <h1>Bem-vindo a Lanchonete do Bairro</h1>
+    <a href="#cardapio" class="btn">Ver Cardapio &rarr;</a>
+  </section>
+
+  <section id="cardapio">
+    <h2>Nosso Cardapio</h2>
+    <div class="itens">
+      <div class="card">
+        <h3>X-Burguer</h3>
+        <p class="preco">R$ 18,90</p>
+        <button>Pedir</button>
+      </div>
+      <div class="card">
+        <h3>X-Bacon</h3>
+        <p class="preco">R$ 21,90</p>
+        <button>Pedir</button>
+      </div>
+      <div class="card">
+        <h3>Combo Familia</h3>
+        <p class="preco">R$ 45,90</p>
+        <button>Pedir</button>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2024 Lanchonete do Bairro</p>
+  </footer>
+
+  <script src="cardapio.js"></script>
 </body>
 </html>
