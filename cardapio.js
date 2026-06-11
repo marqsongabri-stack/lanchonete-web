@@ -1,10 +1,7 @@
-// Logica inicial do cardapio
-document.addEventListener("DOMContentLoaded", function () {
-  const botoes = document.querySelectorAll("#cardapio button");
-  botoes.forEach(function (botao) {
-    botao.addEventListener("click", function () {
-      const nome = botao.parentElement.querySelector("h3").textContent;
-      alert("Voce pediu: " + nome);
-    });
-  });
-});
+// Cardapio interativo - itens em array de objetos
+const itensCardapio = [
+  { nome: "X-Burguer",     preco: 18.90, categoria: "Lanches" },
+  { nome: "X-Bacon",       preco: 21.90, categoria: "Lanches" },
+  { nome: "Combo Familia", preco: 45.90, categoria: "Combos"  },
+  { nome: "Milkshake 500ml", preco: 10.90, categoria: "Bebidas" }
+];
